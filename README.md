@@ -22,7 +22,7 @@
 *   **即时语义动作 (On-the-fly SDT)**：
     *   **核心设计选择**：本项目采用了龙书提到的**无 AST 方案**。
     *   在解析过程中直接执行语义动作，将 JSON 文本流直接转换为 Python 原生对象 (`dict`, `list`, 等)。
-    *   这与我的 [C++ ExprCalculate](https://github.com/your-username/cpp-expr-eval) 项目（专注于构建 AST）形成了对比实践。
+    *   这与我的 [C++ ExprCalculate](https://github.com/tyx3211/cpp-expr-eval) 项目（专注于构建 AST）形成了对比实践。
 *   **双向支持**：不仅支持反序列化（Parse），还实现了序列化（Dump）功能。
 
 ## 🛠️ 技术深度 (Technical Depth)
@@ -108,5 +108,7 @@ print(json_str)
 ## License
 
 MIT License
+
+
 
 
