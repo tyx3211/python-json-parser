@@ -1,0 +1,40 @@
+{
+    "string": "Hello, world!",
+    "number": 1234567890,
+    "negativeNumber": -987654321,
+    "floatNumber": 3.1415926535,
+    "negativeFloat": -0.0001,
+    "booleanTrue": true,
+    "booleanFalse": false,
+    "nullValue": null,
+    "emptyObject": {},
+    "emptyArray": [],
+    "simpleArray": [1, 2, 3, 4, 5],
+    "nestedArray": [[1, 2, 3], ["a", "b", "c"], [true, false, null]],
+    "arrayWithObjects": [
+        {"id": 1, "name": "Alice"},
+        {"id": 2, "name": "Bob"},
+        {"id": 3, "name": "Charlie"}
+    ],
+    "nestedObject": {
+        "level1": {
+            "level2": {
+                "level3": {
+                    "key": "value",
+                    "list": [1, 2, 3],
+                    "deepObject": {
+                        "deepKey": "deepValue"
+                    }
+                }
+            }
+        }
+    },
+    "complexArray": [
+        123,
+        "text",
+        true,
+        null,
+        [1, 2, 3],
+        {"key": "value"}
+    ]
+}
